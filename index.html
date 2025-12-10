@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gourmet Go - Buscador de Recetas</title>
+
+<!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navbat -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Gourmet Go</a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="py-5 hero-buscador">
+    <div class="container text-center">
+      <h1 class="display-5 fw-bold mb-3">Buscador de Recetas</h1>
+      <p class="lead mb-4">
+        Encuentra recetas deliciosas por ingrediente, tipo de plato o inspiración del momento.
+      </p>
+
+<!-- formulario de busqueda -->
+      <form class="row justify-content-center g-2 g-md-3">
+        <div class="col-12 col-md-6">
+          <input
+            type="text"
+            class="form-control form-control-lg"
+            placeholder="Busca por ingrediente, receta o tipo de plato..."
+          />
+        </div>
+        <div class="col-12 col-md-auto">
+          <button type="submit" class="btn btn-primary btn-lg w-100">
+            Buscar
+          </button>
+        </div>
+      </form>
+    </div>
+  </header>
+
+<!-- recetas de ejemplo -->
+  <main class="py-5">
+    <div class="container">
+      <h2 class="mb-4 text-center">Recetas destacadas</h2>
+      <p class="text-center text-muted mb-5">
+        Ejemplos de resultados que podrías encontrar con nuestro buscador.
+      </p>
+
+      <!-- HU-02 + HU-03: grid recetas -->
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.pexels.com/photos/14386738/pexels-photo-14386738.jpeg?auto=compress&cs=tinysrgb&w=800"
+              class="card-img-top"
+              alt="Pasta con salsa de tomate y albahaca"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Pasta con tomate y albahaca</h5>
+              <p class="card-text flex-grow-1">
+                Una receta clásica y rápida con pocos ingredientes: pasta, tomate, ajo y albahaca fresca.
+              </p>
+              <a href="#" class="btn btn-primary mt-2">Ver receta</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.pexels.com/photos/3298180/pexels-photo-3298180.jpeg?auto=compress&cs=tinysrgb&w=800"
+              class="card-img-top"
+              alt="Ensalada fresca con verduras"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Ensalada fresca de verano</h5>
+              <p class="card-text flex-grow-1">
+                Mezcla crujiente de hojas verdes, tomate cherry, pepino y una vinagreta ligera.
+              </p>
+              <a href="#" class="btn btn-primary mt-2">Ver receta</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=800"
+              class="card-img-top"
+              alt="Panqueques con frutos rojos"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Panqueques con frutos rojos</h5>
+              <p class="card-text flex-grow-1">
+                Esponjosos panqueques acompañados de frutos rojos y miel, perfectos para el desayuno.
+              </p>
+              <a href="#" class="btn btn-primary mt-2">Ver receta</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.pexels.com/photos/1580466/pexels-photo-1580466.jpeg?auto=compress&cs=tinysrgb&w=800"
+              class="card-img-top"
+              alt="Pollo salteado con verduras"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Salteado de pollo y verduras</h5>
+              <p class="card-text flex-grow-1">
+                Un plato completo y colorido, ideal para almuerzos rápidos y saludables.
+              </p>
+              <a href="#" class="btn btn-primary mt-2">Ver receta</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Crad 5 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.pexels.com/photos/4109138/pexels-photo-4109138.jpeg?auto=compress&cs=tinysrgb&w=800"
+              class="card-img-top"
+              alt="Tazón de ramen"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Ramen casero</h5>
+              <p class="card-text flex-grow-1">
+                Caldo aromático con fideos, huevo, vegetales y proteína a elección.
+              </p>
+              <a href="#" class="btn btn-primary mt-2">Ver receta</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-12 col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.pexels.com/photos/4109991/pexels-photo-4109991.jpeg?auto=compress&cs=tinysrgb&w=800"
+              class="card-img-top"
+              alt="Brownies de chocolate"
+            />
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Brownies de chocolate</h5>
+              <p class="card-text flex-grow-1">
+                Intensos, húmedos y fáciles de preparar. El postre perfecto para compartir.
+              </p>
+              <a href="#" class="btn btn-primary mt-2">Ver receta</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="py-4 bg-dark text-light">
+    <div class="container text-center">
+      <small>© 2025 Gourmet Go · Buscador de Recetas · Prototipo Sprint 1</small>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS-->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+  </script>
+
+  <!-- js -->
+  <script src="app.js"></script>
+</body>
+</html>
